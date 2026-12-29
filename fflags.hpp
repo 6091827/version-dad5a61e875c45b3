@@ -1,14 +1,13 @@
 #pragma once
 /* =============================================================
-/*                     L O R D . L U I S
+/*                   L O R D . L U I S
 /* -------------------------------------------------------------
 /*  Roblox Version  : version-a6be0dc9d0dd480e                   
 /*  Dumper Version  : RbxDumperV2                                
-/*  Dumped At       : 19:48 01/12/2026                           
-/*  Total Offsets   : 15258                                      
-/*  Requested Build : version-dad5a61e875c45b3                   
+/*  Dumped At       : 23:46 24/12/2026 (GMT)                     
+/*  Total Offsets   : 1831   
+/*   Requested Build : version-dad5a61e875c45b3
 /* =============================================================
-*/
 
 #include <cstdint>
 #include <string>
